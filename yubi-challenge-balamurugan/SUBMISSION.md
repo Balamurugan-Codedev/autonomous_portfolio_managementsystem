@@ -1,8 +1,8 @@
 # Problem 5 – Autonomous Portfolio Management System
 **Candidate Name:** V. Balamurugan
 **Institution & Roll Identifier:** [College Name] | 2023503015
-**GitHub Repository Link:** [URL]
-**Target Commit Hash:** [SHA] 
+**GitHub Repository Link:** [https://github.com/Balamurugan-Codedev/autonomous_portfolio_managementsystem/tree/main/yubi-challenge-balamurugan]
+**Target Commit Hash:** [6543df0a6e5d909ffc057b3eedb2f8f2e648efa6] 
 
 ## 1. Problem Definition
 Run continuous asset management for 50 clients over a simulated two years with zero compliance breaches or unsuitable trades. Agents are fallible, so safety must not depend on agent correctness.
