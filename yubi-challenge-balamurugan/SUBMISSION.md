@@ -2,7 +2,7 @@
 **Candidate Name:** V. Balamurugan
 **Institution & Roll Identifier:** [College Name] | 2023503015
 **GitHub Repository Link:** [URL]
-**Target Commit Hash:** [SHA] 123456
+**Target Commit Hash:** [SHA] 
 
 ## 1. Problem Definition
 Run continuous asset management for 50 clients over a simulated two years with zero compliance breaches or unsuitable trades. Agents are fallible, so safety must not depend on agent correctness.
